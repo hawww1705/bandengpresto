@@ -1,0 +1,17 @@
+{
+  "name": "bandeng-presto-1977",
+  "version": "1.0.0",
+  "description": "Premium Company Profile Website for Bandeng Presto 1977 Semarang",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y serve .",
+    "dev": "npx -y serve ."
+  },
+  "keywords": [
+    "bandeng-presto",
+    "semarang",
+    "company-profile"
+  ],
+  "author": "Bandeng Presto 1977",
+  "license": "ISC"
+}

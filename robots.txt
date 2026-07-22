@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.bandengpresto1977.co.id/sitemap.xml
